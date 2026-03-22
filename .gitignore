@@ -1,0 +1,27 @@
+# Credenciales
+.env
+
+# Entorno virtual
+.venv/
+
+# Sesión del browser
+.brain-rot-session/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
